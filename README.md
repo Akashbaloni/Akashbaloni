@@ -47,7 +47,7 @@ I'm a data scientist who likes to finish things. Every project I build goes the 
     <td width="50%" valign="top">
       <h3>🎯 Criteo A/B Test & Uplift</h3>
       <p><b>Did the ads bring anyone new?</b></p>
-      <p>Analysis of a randomized A/B test on <b>13.98M users</b>: SRM, covariate balance and power checks, causal estimates (ITT, CACE) and S/T/X-learner uplift models. Ads lifted visits by <b>+1.07 pp</b> (+27.9%), the most active 20% of users drive 88% of the gain, and the project ends with a per-impression pricing and ROI recommendation.</p>
+      <p>Analysis of a randomized A/B test on a <b>1.4M-user random sample</b> of Criteo's 13.98M-user dataset: SRM, covariate balance and power checks, causal estimates (ITT, CACE) and S/T/X-learner uplift models. Ads lifted visits by <b>+0.81 pp</b> after covariate adjustment (+1.07 pp unadjusted), the most active 20% of users drive 88% of the gain, and the project ends with a per-impression pricing and ROI recommendation.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
         <img src="https://img.shields.io/badge/LightGBM-9ACD32?style=flat-square" alt="LightGBM" />
